@@ -1,0 +1,29 @@
+
+.container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 25px;
+}
+
+h1 {
+  color: blue;
+}
+
+h2 {
+  color: darkgreen;
+  margin-top: 25px;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 5px;
+  background-color: royalblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkblue;
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "empId": 101,
+    "name": "Rahul",
+    "designation": "Developer",
+    "salary": 30000
+  },
+  {
+    "empId": 102,
+    "name": "Priya",
+    "designation": "Tester",
+    "salary": 25000
+  },
+  {
+    "empId": 103,
+    "name": "Amit",
+    "designation": "Manager",
+    "salary": 40000
+  }
+]

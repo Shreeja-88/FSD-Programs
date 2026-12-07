@@ -1,91 +1,78 @@
 <!--
-a) create an HTML page with a list of items, a few buttons and some paragraphs.
-b) write js for the following:
-	* Change the bg color of an element by its id	
-	* change the txt color of all list(<li>) item to blue 
-	* Change the text of all buttons to "Clicked!" when clicked
-	* Increase the font size of all paragraphs
-	* select the first element with a specific class and change its text.
+1. Create an HTML page with a list of items, a few buttons and some paragraphs.
+
+2. Develop JavaScript Solutions for the Given Requirements:
+a. Change the background color of an element by its id.
+b. Change the text color of all list items (<li> ) to blue.
+c. Change the text of all buttons to "Clicked!" when clicked.
+d. Increase the font size of all paragraphs.
+e. Select the first element with a specific class and change its text.
 	
 -->
 
 <!DOCTYPE html>
 <html>
 <head>
-  <title>DOM Manipulation Example</title>
-
-  <style>
-    #myBox {
-      background-color: yellow;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
-
-    li {
-      margin: 5px;
-    }
-
-    button {
-      padding: 10px;
-      margin: 5px;
-    }
-
-    p {
-      color: green;
-    }
-
-    .special {
-      font-weight: bold;
-      color: purple;
-    }
-  </style>
+    <title>DOM Manipulation</title>
 </head>
-
 <body>
 
-  <div id="myBox">My Box</div>
-  <ul>
-    <li>Item 1</li>
-    <li>Item 2</li>
-    <li>Item 3</li>
-    <li>Item 4</li>
-  </ul>
+<h2 id="heading">JavaScript DOM Operations</h2>
 
-  <button>Button 1</button>
-  <button>Button 2</button>
+<ul>
+    <li>Apple</li>
+    <li>Mango</li>
+    <li>Orange</li>
+</ul>
 
-  <p>Paragraph 1</p>
-  <p>Paragraph 2</p>
-  <p>
-  This is a simple webpage demonstrating DOM manipulation using JavaScript.
-  It contains a list, buttons, and paragraphs that can be modified dynamically.
-</p>
+<button onclick="changeColor()">Change Background</button>
+<button onclick="changeButtons()">Click Me</button>
+<button onclick="changeClass()">Change Text</button>
 
+<p>This is first paragraph.</p>
+<p>This is second paragraph.</p>
 
-  <div class="special">Original Text</div>
+<h3 class="demo">Original Text</h3>
+<h3 class="demo">Another Text</h3>
 
-  <script>
-    document.getElementById("myBox").style.backgroundColor = "lightblue";
+<script>
 
-    let items = document.getElementsByTagName("li");
-    for (let item of items) {
-      item.style.color = "blue";
+// a. Change background color using ID
+function changeColor() {
+    document.getElementById("heading").style.backgroundColor = "yellow";
+}
+
+// b. Change all list items to blue
+let items = document.getElementsByTagName("li");
+
+for(let i = 0; i < items.length; i++) {
+    items[i].style.color = "blue";
+}
+
+// c. Change all buttons text to Clicked!
+function changeButtons() {
+    let btn = document.getElementsByTagName("button");
+
+    for(let i = 0; i < btn.length; i++) {
+        btn[i].innerHTML = "Clicked!";
     }
+}
 
-    let buttons = document.getElementsByTagName("button");
-    for (let btn of buttons) {
-      btn.addEventListener("click", function() {
-        btn.textContent = "Clicked!";
-      });
-    }
+// d. Increase font size of all paragraphs
+let para = document.getElementsByTagName("p");
 
-    let para = document.getElementsByTagName("p");
-    for (let p of para) {
-      p.style.fontSize = "20px";
-    }
-	
-    document.querySelector(".special").textContent = "Changed Text";
-  </script>
+for(let i = 0; i < para.length; i++) {
+    para[i].style.fontSize = "25px";
+}
+
+// e. Change text of first element with class demo
+function changeClass() {
+    document.querySelector(".demo").innerHTML = "Text Changed!";
+}
+
+</script>
 
 </body>
 </html>
+
+<!--Open terminal and run: start index.html-->

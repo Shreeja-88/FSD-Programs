@@ -1,0 +1,39 @@
+
+.container {
+  width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+h1 {
+  color: blue;
+}
+
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 15px 0;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #e8f0fe;
+  margin: 10px;
+  padding: 15px;
+  text-align: left;
+  border-radius: 5px;
+}
+
+p {
+  color: red;
+}
